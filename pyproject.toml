@@ -1,0 +1,37 @@
+[project]
+name = "crc-histopathology"
+version = "0.1.0"
+description = "Tools for exploratory analysis of colorectal histopathology slides"
+readme = "README.md"
+requires-python = ">=3.12"
+dependencies = [
+    "datasets>=4.0.0",
+    "ipykernel>=7.4.0",
+    "matplotlib>=3.10.0",
+    "numpy>=2.2.0",
+    "openslide-bin>=4.0.0",
+    "openslide-python>=1.4.0",
+    "pillow>=11.0.0",
+]
+
+[project.optional-dependencies]
+medgemma = [
+    "h5py>=3.13.0",
+    "trident @ git+https://github.com/mahmoodlab/TRIDENT.git@27f724762550092f4812fb788d0d671f979ac481",
+]
+
+[project.scripts]
+crc-histopathology = "crc_histopathology:main"
+crc-preprocess-medgemma = "crc_histopathology.preprocessing.medgemma:main"
+crc-build-medgemma-sft = "crc_histopathology.preprocessing.medgemma_sft:main"
+crc-medgemma-prefetch = "crc_histopathology.training.prefetch_models:main"
+crc-medgemma-preflight = "crc_histopathology.training.preflight:main"
+crc-medgemma-sft = "crc_histopathology.training.train_sft:main"
+crc-medgemma-pilot = "crc_histopathology.training.pilot:main"
+crc-medgemma-report = "crc_histopathology.training.report:main"
+crc-medgemma-evaluate = "crc_histopathology.training.evaluate_sft:main"
+crc-medgemma-evaluate-matrix = "crc_histopathology.training.evaluate_matrix:main"
+
+[build-system]
+requires = ["uv_build>=0.13.1,<0.14.0"]
+build-backend = "uv_build"

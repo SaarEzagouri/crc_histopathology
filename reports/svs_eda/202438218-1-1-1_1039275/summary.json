@@ -1,0 +1,448 @@
+{
+  "schema_version": "1.1",
+  "generated_at_utc": "2026-11-30T08:58:35.532025+00:00",
+  "slide": {
+    "file": {
+      "path": "C:\\Projects\\crc_histopathology\\data\\202438218-1-1-1_1039275.svs",
+      "name": "202438218-1-1-1_1039275.svs",
+      "suffix": ".svs",
+      "bytes": 358381965,
+      "human_size": "341.8 MiB",
+      "modified_at_utc": "2025-11-12T19:39:52+00:00"
+    },
+    "vendor": "aperio",
+    "quickhash_1": "14267c9c9d8cee4f1c05ccc69a27a0f2331014ae3a95a7f6815aa8a290af064c",
+    "level_0_dimensions": [
+      31872,
+      35639
+    ],
+    "level_count": 3,
+    "aspect_ratio_width_to_height": 0.8943011869019893,
+    "level_0_megapixels": 1135.886208,
+    "mpp_x_um": 0.2525,
+    "mpp_y_um": 0.2525,
+    "objective_power": 40.0,
+    "physical_size_mm": {
+      "width": 8.04768,
+      "height": 8.9988475
+    },
+    "scanner_date": "11/12/25",
+    "scanner_time": "21:38:58",
+    "scanner_timezone": "GMT+02:00",
+    "scanner_id": "SS7678",
+    "image_id": "1039275",
+    "embedded_icc_profile_bytes": 1687824
+  },
+  "pyramid": [
+    {
+      "level": 0,
+      "width": 31872,
+      "height": 35639,
+      "dimensions": [
+        31872,
+        35639
+      ],
+      "megapixels": 1135.886208,
+      "downsample": 1.0,
+      "effective_mpp": 0.2525,
+      "tiles": {
+        "width": 240,
+        "height": 240,
+        "across": 133,
+        "down": 149,
+        "estimated_total": 19817
+      }
+    },
+    {
+      "level": 1,
+      "width": 7968,
+      "height": 8909,
+      "dimensions": [
+        7968,
+        8909
+      ],
+      "megapixels": 70.986912,
+      "downsample": 4.0001683690649905,
+      "effective_mpp": 1.0100425131889101,
+      "tiles": {
+        "width": 240,
+        "height": 240,
+        "across": 34,
+        "down": 38,
+        "estimated_total": 1292
+      }
+    },
+    {
+      "level": 2,
+      "width": 1992,
+      "height": 2227,
+      "dimensions": [
+        1992,
+        2227
+      ],
+      "megapixels": 4.436184,
+      "downsample": 16.00157162101482,
+      "effective_mpp": 4.040396834306241,
+      "tiles": {
+        "width": 240,
+        "height": 240,
+        "across": 9,
+        "down": 10,
+        "estimated_total": 90
+      }
+    }
+  ],
+  "thumbnail_analysis": {
+    "sample_size": {
+      "width": 1431,
+      "height": 1600
+    },
+    "near_white_fraction": 0.5008132424877708,
+    "near_black_fraction": 0.0,
+    "non_background_fraction": 0.4991867575122292,
+    "tissue_like_fraction": 0.3950436757512229,
+    "tissue_like_bounding_box_in_sample": {
+      "left": 0,
+      "top": 0,
+      "right_exclusive": 1431,
+      "bottom_exclusive": 1600
+    },
+    "saturation": {
+      "mean": 0.09917102754116058,
+      "std": 0.1332128345966339,
+      "min": 0.0,
+      "p01": 0.0,
+      "p05": 0.0,
+      "p25": 0.00392156862745098,
+      "p50": 0.01568627450980392,
+      "p75": 0.20784313725490197,
+      "p95": 0.34901960784313724,
+      "p99": 0.5215686274509804,
+      "max": 0.6392156862745098
+    },
+    "value": {
+      "mean": 0.8796418905258179,
+      "std": 0.10128936916589737,
+      "min": 0.3254901960784314,
+      "p01": 0.592156862745098,
+      "p05": 0.6627450980392157,
+      "p25": 0.8196078431372549,
+      "p50": 0.9372549019607843,
+      "p75": 0.9529411764705882,
+      "p95": 0.9568627450980393,
+      "p99": 0.9607843137254902,
+      "max": 1.0
+    },
+    "rgb_channels": {
+      "red": {
+        "mean": 220.89271545410156,
+        "std": 31.481536865234375,
+        "min": 55.0,
+        "p01": 94.0,
+        "p05": 159.0,
+        "p25": 207.0,
+        "p50": 237.0,
+        "p75": 242.0,
+        "p95": 243.0,
+        "p99": 244.0,
+        "max": 255.0
+      },
+      "green": {
+        "mean": 206.18544006347656,
+        "std": 47.751708984375,
+        "min": 48.0,
+        "p01": 94.0,
+        "p05": 113.0,
+        "p25": 164.0,
+        "p50": 235.0,
+        "p75": 243.0,
+        "p95": 244.0,
+        "p99": 245.0,
+        "max": 255.0
+      },
+      "blue": {
+        "mean": 221.82839965820312,
+        "std": 27.420297622680664,
+        "min": 83.0,
+        "p01": 151.0,
+        "p05": 167.0,
+        "p25": 200.0,
+        "p50": 238.0,
+        "p75": 243.0,
+        "p95": 244.0,
+        "p99": 244.0,
+        "max": 254.0
+      }
+    },
+    "estimated_tissue_like_bounding_box_at_level_0": {
+      "left": 0,
+      "top": 0,
+      "right_exclusive": 31872,
+      "bottom_exclusive": 35639
+    }
+  },
+  "associated_images": [
+    {
+      "name": "label",
+      "width": 669,
+      "height": 640,
+      "mode": "RGBA",
+      "exported": false,
+      "exported_path": ""
+    },
+    {
+      "name": "macro",
+      "width": 1600,
+      "height": 625,
+      "mode": "RGBA",
+      "exported": true,
+      "exported_path": "associated_images/macro.png"
+    },
+    {
+      "name": "thumbnail",
+      "width": 686,
+      "height": 768,
+      "mode": "RGBA",
+      "exported": true,
+      "exported_path": "associated_images/thumbnail.png"
+    }
+  ],
+  "properties": {
+    "openslide": {
+      "openslide.associated.label.height": "640",
+      "openslide.associated.label.width": "669",
+      "openslide.associated.macro.height": "625",
+      "openslide.associated.macro.width": "1600",
+      "openslide.associated.thumbnail.height": "768",
+      "openslide.associated.thumbnail.icc-size": "1687824",
+      "openslide.associated.thumbnail.width": "686",
+      "openslide.comment": "Aperio Image Library v12.0.15 \r\n32512x35739 [0,100 31872x35639] (240x240) JPEG/RGB Q=70|AppMag = 40|StripeWidth = 2032|ScanScope ID = SS7678|Filename = 202438218-1-1-1_1039275|Date = 11/12/25|Time = 21:38:58|Time Zone = GMT+02:00|User = a4eedbeb-d0a9-4b94-9d7d-f46255ae9fff|MPP = 0.2525|Left = 17.600027|Top = 19.501612|LineCameraSkew = 0.000323|LineAreaXOffset = 0.025550|LineAreaYOffset = -0.013987|Focus Offset = 0.000000|ImageID = 1039275|Exposure Time = 45|Exposure Scale = 0.000001|DisplayColor = 0|SessonMode = NR|OriginalWidth = 32512|OriginalHeight = 35739|ICC Profile = AT2",
+      "openslide.icc-size": "1687824",
+      "openslide.level-count": "3",
+      "openslide.level[0].downsample": "1",
+      "openslide.level[0].height": "35639",
+      "openslide.level[0].tile-height": "240",
+      "openslide.level[0].tile-width": "240",
+      "openslide.level[0].width": "31872",
+      "openslide.level[1].downsample": "4.0001683690649905",
+      "openslide.level[1].height": "8909",
+      "openslide.level[1].tile-height": "240",
+      "openslide.level[1].tile-width": "240",
+      "openslide.level[1].width": "7968",
+      "openslide.level[2].downsample": "16.001571621014818",
+      "openslide.level[2].height": "2227",
+      "openslide.level[2].tile-height": "240",
+      "openslide.level[2].tile-width": "240",
+      "openslide.level[2].width": "1992",
+      "openslide.mpp-x": "0.2525",
+      "openslide.mpp-y": "0.2525",
+      "openslide.objective-power": "40",
+      "openslide.quickhash-1": "14267c9c9d8cee4f1c05ccc69a27a0f2331014ae3a95a7f6815aa8a290af064c",
+      "openslide.vendor": "aperio"
+    },
+    "scanner": {
+      "aperio.AppMag": "40",
+      "aperio.Date": "11/12/25",
+      "aperio.DisplayColor": "0",
+      "aperio.Exposure Scale": "0.000001",
+      "aperio.Exposure Time": "45",
+      "aperio.Filename": "202438218-1-1-1_1039275",
+      "aperio.Focus Offset": "0.000000",
+      "aperio.ICC Profile": "AT2",
+      "aperio.ImageID": "1039275",
+      "aperio.Left": "17.600027",
+      "aperio.LineAreaXOffset": "0.025550",
+      "aperio.LineAreaYOffset": "-0.013987",
+      "aperio.LineCameraSkew": "0.000323",
+      "aperio.MPP": "0.2525",
+      "aperio.OriginalHeight": "35739",
+      "aperio.OriginalWidth": "32512",
+      "aperio.ScanScope ID": "SS7678",
+      "aperio.SessonMode": "NR",
+      "aperio.StripeWidth": "2032",
+      "aperio.Time": "21:38:58",
+      "aperio.Time Zone": "GMT+02:00",
+      "aperio.Top": "19.501612",
+      "aperio.User": "a4eedbeb-d0a9-4b94-9d7d-f46255ae9fff"
+    },
+    "tiff": {
+      "tiff.ImageDescription": "Aperio Image Library v12.0.15 \r\n32512x35739 [0,100 31872x35639] (240x240) JPEG/RGB Q=70|AppMag = 40|StripeWidth = 2032|ScanScope ID = SS7678|Filename = 202438218-1-1-1_1039275|Date = 11/12/25|Time = 21:38:58|Time Zone = GMT+02:00|User = a4eedbeb-d0a9-4b94-9d7d-f46255ae9fff|MPP = 0.2525|Left = 17.600027|Top = 19.501612|LineCameraSkew = 0.000323|LineAreaXOffset = 0.025550|LineAreaYOffset = -0.013987|Focus Offset = 0.000000|ImageID = 1039275|Exposure Time = 45|Exposure Scale = 0.000001|DisplayColor = 0|SessonMode = NR|OriginalWidth = 32512|OriginalHeight = 35739|ICC Profile = AT2",
+      "tiff.ResolutionUnit": "inch"
+    }
+  },
+  "warnings": [
+    "Scanner-reported original width (32512) differs from OpenSlide level-0 width (31872), indicating cropped/tiled bounds.",
+    "Scanner-reported original height (35739) differs from OpenSlide level-0 height (35639), indicating cropped/tiled bounds.",
+    "An embedded ICC color profile is present. Generated PNG previews omit it for portability; decide whether pipeline preprocessing should apply this profile or normalize colors consistently downstream."
+  ],
+  "external_samples": {
+    "source_directories": [
+      "D:\\06.11.25"
+    ],
+    "candidate_count": 125,
+    "sample_count": 5,
+    "seed": 2322834387762848930,
+    "thumbnail_edge": 720,
+    "selected": [
+      {
+        "index": 1,
+        "source_path": "D:\\06.11.25\\New folder\\201612556-1-1-4_1039956.svs",
+        "source_name": "201612556-1-1-4_1039956.svs",
+        "source_bytes": 546865249,
+        "source_human_size": "521.5 MiB",
+        "vendor": "aperio",
+        "level_0_dimensions": [
+          91632,
+          31105
+        ],
+        "level_count": 4,
+        "level_downsamples": [
+          1.0,
+          4.000064300411523,
+          16.000257201646093,
+          32.003308675035115
+        ],
+        "mpp_x_um": 0.5035,
+        "mpp_y_um": 0.5035,
+        "objective_power": 20.0,
+        "preview_path": "external_samples/01_201612556-1-1-4_1039956.png",
+        "preview_dimensions": [
+          720,
+          244
+        ],
+        "preview_bytes": 201011,
+        "tissue_like_fraction": 0.14935109289617488,
+        "near_white_fraction": 0.7092953096539162
+      },
+      {
+        "index": 2,
+        "source_path": "D:\\06.11.25\\New folder\\202121950-1-1-1_1039971.svs",
+        "source_name": "202121950-1-1-1_1039971.svs",
+        "source_bytes": 311739417,
+        "source_human_size": "297.3 MiB",
+        "vendor": "aperio",
+        "level_0_dimensions": [
+          57768,
+          30109
+        ],
+        "level_count": 3,
+        "level_downsamples": [
+          1.0,
+          4.0000664275275675,
+          16.004563641959763
+        ],
+        "mpp_x_um": 0.5035,
+        "mpp_y_um": 0.5035,
+        "objective_power": 20.0,
+        "preview_path": "external_samples/02_202121950-1-1-1_1039971.png",
+        "preview_dimensions": [
+          720,
+          375
+        ],
+        "preview_bytes": 229079,
+        "tissue_like_fraction": 0.12077037037037038,
+        "near_white_fraction": 0.807725925925926
+      },
+      {
+        "index": 3,
+        "source_path": "D:\\06.11.25\\202524246-1-1-1_1039085.svs",
+        "source_name": "202524246-1-1-1_1039085.svs",
+        "source_bytes": 994104135,
+        "source_human_size": "948.1 MiB",
+        "vendor": "aperio",
+        "level_0_dimensions": [
+          101592,
+          44639
+        ],
+        "level_count": 4,
+        "level_downsamples": [
+          1.0,
+          4.0001344206470115,
+          16.003319156366665,
+          32.014899800115536
+        ],
+        "mpp_x_um": 0.2525,
+        "mpp_y_um": 0.2525,
+        "objective_power": 40.0,
+        "preview_path": "external_samples/03_202524246-1-1-1_1039085.png",
+        "preview_dimensions": [
+          720,
+          316
+        ],
+        "preview_bytes": 112388,
+        "tissue_like_fraction": 0.12174753867791842,
+        "near_white_fraction": 0.8525404360056259
+      },
+      {
+        "index": 4,
+        "source_path": "D:\\06.11.25\\New folder\\202127352-1-1-1_1039967.svs",
+        "source_name": "202127352-1-1-1_1039967.svs",
+        "source_bytes": 643092693,
+        "source_human_size": "613.3 MiB",
+        "vendor": "aperio",
+        "level_0_dimensions": [
+          91632,
+          34132
+        ],
+        "level_count": 4,
+        "level_downsamples": [
+          1.0,
+          4.0,
+          16.000937646507268,
+          32.012175134782325
+        ],
+        "mpp_x_um": 0.5035,
+        "mpp_y_um": 0.5035,
+        "objective_power": 20.0,
+        "preview_path": "external_samples/04_202127352-1-1-1_1039967.png",
+        "preview_dimensions": [
+          720,
+          268
+        ],
+        "preview_bytes": 187277,
+        "tissue_like_fraction": 0.18565505804311774,
+        "near_white_fraction": 0.7168428689883913
+      },
+      {
+        "index": 5,
+        "source_path": "D:\\06.11.25\\202523498-1-1-4_1039060.svs",
+        "source_name": "202523498-1-1-4_1039060.svs",
+        "source_bytes": 2991357345,
+        "source_human_size": "2.8 GiB",
+        "vendor": "aperio",
+        "level_0_dimensions": [
+          155376,
+          79735
+        ],
+        "level_count": 4,
+        "level_downsamples": [
+          1.0,
+          4.000075252094517,
+          16.000702388119606,
+          64.03197710495877
+        ],
+        "mpp_x_um": 0.2525,
+        "mpp_y_um": 0.2525,
+        "objective_power": 40.0,
+        "preview_path": "external_samples/05_202523498-1-1-4_1039060.png",
+        "preview_dimensions": [
+          720,
+          369
+        ],
+        "preview_bytes": 202566,
+        "tissue_like_fraction": 0.1332693465823547,
+        "near_white_fraction": 0.7702047576031316
+      }
+    ],
+    "failures": []
+  },
+  "artifacts": {
+    "json_summary": "summary.json",
+    "markdown_summary": "summary.md",
+    "html_report": "report.html",
+    "slide_thumbnail": "slide_thumbnail.png",
+    "histogram_figure": "rgb_channel_histograms.png",
+    "pyramid_figure": "pyramid.png",
+    "external_sample_manifest": "external_samples/manifest.json"
+  }
+}

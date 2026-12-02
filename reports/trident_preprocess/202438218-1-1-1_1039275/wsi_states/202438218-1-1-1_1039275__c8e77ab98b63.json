@@ -1,0 +1,73 @@
+{
+  "meta": {},
+  "resume": {
+    "last_status": "completed",
+    "last_task": "coords:20x_256px_0px_overlap",
+    "last_updated_at": "2026-11-30T15:11:06+0200"
+  },
+  "schema_version": 2,
+  "slide": {
+    "abs_path": "C:\\Projects\\crc_histopathology\\data\\202438218-1-1-1_1039275.svs",
+    "ext": ".svs",
+    "id": "202438218-1-1-1_1039275.svs__c8e77ab98b63",
+    "name": "202438218-1-1-1_1039275",
+    "reader_type": "OpenSlideWSI",
+    "rel_path": null
+  },
+  "summary": {
+    "coords": {
+      "20x_256px_0px_overlap": "completed"
+    },
+    "segmentation": "completed"
+  },
+  "tasks": {
+    "coords:20x_256px_0px_overlap": {
+      "_active_attempt_id": null,
+      "attempts": [
+        {
+          "attempt_id": "993783761261",
+          "duration_s": 6.764493942260742,
+          "error": null,
+          "finished_at": "2026-11-30T15:11:06+0200",
+          "finished_epoch": 1796044266.8149097,
+          "result": "completed",
+          "started_at": "2026-11-30T15:11:00+0200",
+          "started_epoch": 1796044260.0504158
+        }
+      ],
+      "message": "Patch coords generated.",
+      "outputs": {
+        "coords_h5": "C:\\Projects\\crc_histopathology\\reports\\trident_preprocess\\202438218-1-1-1_1039275\\20x_256px_0px_overlap\\patches\\202438218-1-1-1_1039275_patches.h5",
+        "coords_viz": "C:\\Projects\\crc_histopathology\\reports\\trident_preprocess\\202438218-1-1-1_1039275\\20x_256px_0px_overlap\\visualization\\202438218-1-1-1_1039275.jpg",
+        "patch_images": "C:\\Projects\\crc_histopathology\\reports\\trident_preprocess\\202438218-1-1-1_1039275\\20x_256px_0px_overlap\\patch_images\\202438218-1-1-1_1039275"
+      },
+      "reason": null,
+      "status": "completed"
+    },
+    "segmentation": {
+      "_active_attempt_id": null,
+      "attempts": [
+        {
+          "attempt_id": "8600630cb535",
+          "duration_s": 1.4562783241271973,
+          "error": null,
+          "finished_at": "2026-11-30T15:10:04+0200",
+          "finished_epoch": 1796044204.0114613,
+          "result": "completed",
+          "started_at": "2026-11-30T15:10:02+0200",
+          "started_epoch": 1796044202.555183
+        }
+      ],
+      "message": "Tissue segmented.",
+      "outputs": {
+        "contour_geojson": "C:\\Projects\\crc_histopathology\\reports\\trident_preprocess\\202438218-1-1-1_1039275\\contours_geojson\\202438218-1-1-1_1039275.geojson",
+        "contour_jpg": "C:\\Projects\\crc_histopathology\\reports\\trident_preprocess\\202438218-1-1-1_1039275\\contours\\202438218-1-1-1_1039275.jpg",
+        "thumbnail": "C:\\Projects\\crc_histopathology\\reports\\trident_preprocess\\202438218-1-1-1_1039275\\thumbnails\\202438218-1-1-1_1039275.jpg"
+      },
+      "reason": null,
+      "status": "completed"
+    }
+  },
+  "trident_version": "0.3.2",
+  "updated_at": "2026-11-30T15:11:06+0200"
+}

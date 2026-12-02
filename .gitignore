@@ -1,0 +1,14 @@
+.venv/
+__pycache__/
+*.py[cod]
+*.png
+*.jpg
+*.jpeg
+*.svs
+*.html
+*.csv
+data/
+brev-transfer/
+brev-results.tar.gz
+reports/brev_pilot/
+reports/brev_results/

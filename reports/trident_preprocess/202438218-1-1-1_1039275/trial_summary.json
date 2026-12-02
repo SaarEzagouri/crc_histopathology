@@ -1,0 +1,43 @@
+{
+  "trident_version": "0.3.2",
+  "trident_commit": "27f724762550092f4812fb788d0d671f979ac481",
+  "slide": "C:\\Projects\\crc_histopathology\\data\\202438218-1-1-1_1039275.svs",
+  "slide_dimensions_level0": [
+    31872,
+    35639
+  ],
+  "mpp": [
+    0.2525,
+    0.2525
+  ],
+  "segmenter": "otsu",
+  "segmentation_magnification": 1.25,
+  "target_magnification": 20.0,
+  "patch_size": 256,
+  "patch_size_level0": 512.0,
+  "overlap": 0,
+  "minimum_tissue_proportion": 0.5,
+  "accepted_patch_count": 1422,
+  "coordinate_min_level0": [
+    3072,
+    3584
+  ],
+  "coordinate_max_level0": [
+    26624,
+    34816
+  ],
+  "all_coordinates_in_bounds": true,
+  "dumped_patch_count": 48,
+  "dumped_patch_dimensions": [
+    [
+      256,
+      256
+    ]
+  ],
+  "representative_white_fraction": {
+    "min": 0.0,
+    "median": 9.1552734375e-05,
+    "max": 0.1094970703125
+  },
+  "contact_sheet": "C:\\Projects\\crc_histopathology\\reports\\trident_preprocess\\202438218-1-1-1_1039275\\representative_tiles.png"
+}

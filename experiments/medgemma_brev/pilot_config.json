@@ -1,0 +1,108 @@
+{
+  "schema_version": "1.0",
+  "experiment": "medgemma-crc-body-part-brev-pilot",
+  "brev": {
+    "instance": "hadassah-rtxpro-bench",
+    "organization": "nv-evaluations-2",
+    "hourly_rate_usd": 29.0,
+    "hourly_rate_source": "User-provided instance rate for hadassah-rtxpro-bench on 2026-12-02",
+    "gpu": {
+      "model": "NVIDIA RTX PRO Server 6000",
+      "count": 4,
+      "memory_gib_per_gpu": 96,
+      "cpu_count": 96,
+      "system_memory_gib": 1024
+    }
+  },
+  "completion": {
+    "mode": "detached-remote-stop",
+    "stop_instance_after_archive": true,
+    "email": false,
+    "retain_results_on_instance_disk": true
+  },
+  "seed": 42,
+  "datasets": [
+    {
+      "language": "en",
+      "key": "english",
+      "path": "data/preprocessed/medgemma_sft/english/dataset",
+      "image_size": 896,
+      "visual_tokens_per_image": 256
+    },
+    {
+      "language": "he",
+      "key": "hebrew",
+      "path": "data/preprocessed/medgemma_sft/hebrew/dataset",
+      "image_size": 896,
+      "visual_tokens_per_image": 256
+    }
+  ],
+  "models": [
+    {
+      "key": "medgemma-4b-it",
+      "id": "google/medgemma-4b-it",
+      "training_precision": "bf16",
+      "batch_size": 4,
+      "gradient_accumulation_steps": 4,
+      "evaluation_batch_size": 8
+    },
+    {
+      "key": "medgemma-27b-it",
+      "id": "google/medgemma-27b-it",
+      "training_precision": "bf16",
+      "batch_size": 1,
+      "gradient_accumulation_steps": 16,
+      "evaluation_batch_size": 4
+    }
+  ],
+  "lora": {
+    "rank": 16,
+    "alpha": 16,
+    "dropout": 0.05,
+    "target_modules": "all-linear",
+    "train_base_model": false
+  },
+  "benchmark": {
+    "max_steps": -1,
+    "num_train_epochs": 1.0,
+    "train_limit": 0,
+    "eval_limit": 0,
+    "warmup_steps": 2,
+    "per_device_eval_batch_size": 1,
+    "gradient_accumulation_steps": 4,
+    "effective_batch_size": 16,
+    "learning_rate": 0.0002,
+    "max_grad_norm": 0.3,
+    "dataloader_num_workers": 2,
+    "save_adapter": true
+  },
+  "reporting": {
+    "required_quality_metrics": [
+      "accuracy",
+      "per_class_precision",
+      "per_class_recall",
+      "confusion_matrix"
+    ],
+    "minimum_vram_headroom_fraction": 0.1,
+    "stop_at_first_tested_oom": true,
+    "one_training_process_per_gpu": true
+  },
+  "evaluation": {
+    "full_validation_split": true,
+    "generation_batch_size": 4,
+    "max_new_tokens": 32,
+    "do_sample": false,
+    "save_predictions": true,
+    "bootstrap_replicates": 200,
+    "bootstrap_seed": 42
+  },
+  "parallelism": {
+    "max_workers": 4,
+    "cuda_visible_devices": [
+      0,
+      1,
+      2,
+      3
+    ]
+  }
+}
